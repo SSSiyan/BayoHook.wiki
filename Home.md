@@ -78,6 +78,9 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Daze Duration`
 
+`Save State`
+
+`Load State`
 
 ## System
 `Show Hotkey Messages`
