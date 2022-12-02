@@ -23,6 +23,8 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Force Enemy Daze`
 
+`Remove Slow Motion`
+
 `Turbo`
 
 `Damage Dealt Multiplier`
