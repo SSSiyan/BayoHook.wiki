@@ -10,6 +10,7 @@ Run the game. Hit Delete on your keyboard to open the menu to change options.
 Press Save Config to save your current settings. Your config will be reapplied next time you open the game.
 
 # Feature List:
+`Save Config` Save your current checkbox/value configuration. This will be automatically loaded every time you open the game.
 
 ## General
 `Deal No Damage` Deal no damage to enemies.
@@ -26,7 +27,7 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `More Enemy Attacks` Remove the timer that starts when an enemy attacks, allowing any enemy to attack at any time.
 
-`Less Enemy Attacks` Freeze the timer that starts when an enemy attacks, disallowing them to attack.
+`Less Enemy Attacks` Freeze the timer that starts when an enemy attacks, disallowing attacks.
 
 `Remove Slow Motion` Disable the slow motion that occurs when dodging an attack etc.
 
