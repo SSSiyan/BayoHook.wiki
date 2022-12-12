@@ -24,6 +24,10 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Force Enemy Daze`
 
+`More Enemy Attacks`
+
+`Less Enemy Attacks`
+
 `Remove Slow Motion`
 
 `Turbo`
@@ -45,12 +49,28 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Alt Teleport Input`
 
+`Disable Lockon Jump Dodge`
+
+`Lower Divekick Requirement`
+
+`Dual Gun After Burner`
+
+`No Hold Dodge Offset`
+
+`Jump Offset`
+
 `Witch Time Multiplier`
+
+`Animation Swap Test`
 
 `Third Accessory Select`
 
+`Character Select`
+
 ## Stats
 ### General
+`HUD Display`
+
 `Halos`
 
 `Chapters Played`
@@ -90,8 +110,6 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Focus Patch`
 
-`HUD Display`
-
 `Enemy HP In Halo Display`
 
 `NoClip`
@@ -102,14 +120,18 @@ Press Save Config to save your current settings. Your config will be reapplied n
 
 `Force Summoning Clothes`
 
-`Force Gamepad`
+`Save/Load Animation Hotkeys`
+
+`Easy Cutscene Skip`
+
+`Get More Halos`
+
+`Skip Angel Attack`
+
+`Force Input Type`
 
 `Show 9.9+ Combo Multiplier UI`
 
 `Custom Camera Distance`
-
-`Animation Swap Test`
-
-`Character Select`
 
 `Area Jump Test`
