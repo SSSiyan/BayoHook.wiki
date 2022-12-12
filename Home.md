@@ -2,7 +2,7 @@
 
 Download the latest dll [here](https://github.com/SSSiyan/BayoHook/releases)
 
-Place dinput8.dll in the Bayonetta root folder, next to your exe. By default this is C:\Program Files (x86)\Steam\steamapps\common\Bayonetta\
+Place dinput8.dll in the Bayonetta root folder, next to your exe. By default this is `C:\Program Files (x86)\Steam\steamapps\common\Bayonetta\`
 
 Run the game. Hit Delete on your keyboard to open the menu to change options.
 
