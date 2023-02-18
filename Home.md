@@ -34,7 +34,7 @@ To do this:
 
 `One Hit Kill` Kill enemies in one hit.
 
-`Infinite Magic` Lock player magic to max.
+`Disable Slow Motion` Disables slow motion
 
 `Disable Enemy Daze` Stop enemies from ever being dazed.
 
@@ -44,13 +44,19 @@ To do this:
 
 `Less Enemy Attacks` Freeze the timer that starts when an enemy attacks, disallowing attacks.
 
-`Remove Slow Motion` Disable the slow motion that occurs when dodging an attack etc.
+`FreezeMagic` Lock player magic to any value.
 
 `Turbo` Multiply game speed.
 
 `Damage Dealt Multiplier` Deal more damage while this is above 1.0. Deal less damage while this is below 1.0.
 
 `Set Difficulty` Set difficulty on the fly.
+
+`Character Select` Swap to Bayonetta/Jeanne without starting a new save. Set in the costume select screen to apply.
+
+`Costume Select` Swap costumes. Set in mission select.
+
+`Third Accessory Select` Select your third accessory.
 
 `Set Angel Slayer Floor` Set your floor to skip to fights of your choice.
 
@@ -75,13 +81,25 @@ To do this:
 
 `Jump Offset` Dodge Offset through jumps.
 
+`Weapon Swap Offset` Dodge Offset through weapon swaps.
+
+`Infinite Crow Within` Freeze the timer on Crow Within.
+
+`Longer Pillow Talk Charge` Double the charge duration on Pillow Talk.
+
+`Retain Pillow Talk Charge` Pillow Talk will retain charge through weapon swaps.
+
+`Swap Mashes To Holds` Swap mash inputs like those on Odette to hold inputs.
+
+`Always Walk On Walls` Walk on walls anywhere.
+
+`Always Witch Time` Trigger Witch Time on any dodge, even without an enemy.
+
+`Standardized Witch Time` Give Jeanne Bayonetta's Witch Time activation leniency.
+
+`Infinite Divekicks` Remove the limit on how many divekicks you can do before enemy stepping or touching the floor.
+
 `Witch Time Multiplier` Multiply how long Witch Time lasts.
-
-`Animation Swap Test` Test animation swaps.
-
-`Third Accessory Select` Select your third accessory.
-
-`Character Select` Swap to Bayonetta/Jeanne without starting a new save. Set in the costume select screen to apply.
 
 ## Stats
 ### General
@@ -105,6 +123,22 @@ To do this:
 `MP` View and edit your current Magic.
 
 `Remaining Witch Time Duration` View and edit your current remaining Witch Time duration.
+
+`Remaining Invincibility` View and edit your current remaining frames of invincibility.
+
+`Animation Frame` View and edit your current frame of animation.
+
+`Move ID` View and edit your current move ID.
+
+`Move Part` View and edit your current move part.
+
+`String ID` View and edit your current string ID.
+
+`Move Something` Not actually sure this does, but here you can view it.
+
+`Attack Count` View and edit how many attacks into a string you are.
+
+`Hair Colour` View and edit your current hair colour.
 
 ### Enemy
 `Position` View and edit the locked on enemy's position.
@@ -144,10 +178,22 @@ To do this:
 
 `Skip Angel Attack` After a mission results screen, jump straight to mission select.
 
+`60FPS Cutscenes` Cutscenes will play at 60FPS instead of 30.
+
+`Pause When Opening BayoHook` The game will freeze whenever the hook's UI is opened.
+
 `Force Input Type` Force the game to display either keyboard/mouse or gamepad input icons. Disallow certain inputs (such as mouse movement) when forcing gamepad.
 
 `Show 9.9+ Combo Multiplier UI` Your Combo multiplier visually stops at 9.9, but isn't actually capped there. This will show you your true multiplier when you get above 9.9.
 
 `Custom Camera Distance` Set a custom camera distance.
+
+## Extra
+
+`Move Swap Test` Test animation swaps.
+
+`String Swap Test` Test String swaps.
+
+`Combo Maker Test` Swap out a specific string in a combo to create a new combo route.
 
 `Area Jump Test` Load and jump to other areas. Keep in mind other loaded areas might not spawn at your current location.
