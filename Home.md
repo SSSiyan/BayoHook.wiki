@@ -27,6 +27,8 @@ To do this:
 # Feature List:
 `Save Config` Save your current checkbox/value configuration. This will be automatically loaded every time you open the game.
 
+`Bayonetta 2 attachment points` Some costume mods required an alternate exe to function properly. That is unnecessary now this is built into BayoHook.
+
 ## General
 `Deal No Damage` Deal no damage to enemies.
 
