@@ -83,7 +83,7 @@ To do this:
 
 `Jump Offset` Dodge Offset through jumps.
 
-`Weapon Swap Offset` Dodge Offset through weapon swaps.
+`Weapon Swap Offset` Offset through weapon swaps.
 
 `Infinite Crow Within` Freeze the timer on Crow Within.
 
