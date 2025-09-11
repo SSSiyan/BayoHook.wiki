@@ -18,7 +18,7 @@ To do this:
 
 * Hit start, type in Virus.
 
-* Click the first result.
+* Click the first result (should be "Virus & threat protection")
 
 * Click "Manage settings", then scroll down and hit "Add or remove exclusions".
 
